@@ -1,0 +1,14 @@
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\bin\Debug\net10.0\SieMarket.exe
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\bin\Debug\net10.0\SieMarket.deps.json
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\bin\Debug\net10.0\SieMarket.runtimeconfig.json
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\bin\Debug\net10.0\SieMarket.dll
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\bin\Debug\net10.0\SieMarket.pdb
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\obj\Debug\net10.0\SieMarket.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\obj\Debug\net10.0\SieMarket.AssemblyInfoInputs.cache
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\obj\Debug\net10.0\SieMarket.AssemblyInfo.cs
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\obj\Debug\net10.0\SieMarket.csproj.CoreCompileInputs.cache
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\obj\Debug\net10.0\SieMarket.dll
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\obj\Debug\net10.0\refint\SieMarket.dll
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\obj\Debug\net10.0\SieMarket.pdb
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\obj\Debug\net10.0\SieMarket.genruntimeconfig.cache
+C:\Users\sergi\RiderProjects\ConsoleApp1\SieMarket\obj\Debug\net10.0\ref\SieMarket.dll
